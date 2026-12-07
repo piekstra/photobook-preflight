@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "photobook-preflight"
+dynamic = ["version"]
+description = "Check photo book files against a printer's published spec before uploading them"
+readme = "README.md"
+license = "AGPL-3.0-only"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+images = ["Pillow"]   # only for image formats other than JPEG and PNG
+
+[project.scripts]
+photobook-preflight = "photobook_preflight.cli:main"
+
+[project.urls]
+Source = "https://github.com/piekstra/photobook-preflight"
+
+[tool.setuptools.dynamic]
+version = {attr = "photobook_preflight.__version__"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+photobook_preflight = ["printers/*.json"]

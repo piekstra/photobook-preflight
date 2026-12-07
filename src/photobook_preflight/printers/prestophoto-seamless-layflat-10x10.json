@@ -1,0 +1,95 @@
+{
+ "key": "prestophoto-seamless-layflat-10x10",
+ "aliases": [
+  "presto10"
+ ],
+ "vendor": "PrestoPhoto",
+ "product": "10x10 Layflat Hardcover Photo Book, Seamless (Premium 450 paper)",
+ "checked": "2026-12-07",
+ "unit": {
+  "v": "page",
+  "src": "https://www.prestophoto.com/help/10x10+Seamless+Layflat+Photo+Book",
+  "status": "vendor",
+  "note": "one interior PDF of single pages"
+ },
+ "trim_in": {
+  "v": [
+   10,
+   10
+  ],
+  "src": "https://www.prestophoto.com/help/10x10+Seamless+Layflat+Photo+Book",
+  "status": "vendor"
+ },
+ "bleed_in": {
+  "v": 0.125,
+  "src": "https://www.prestophoto.com/help/10x10+Seamless+Layflat+Photo+Book; https://www.prestophoto.com/help/PDF+Specs",
+  "status": "vendor",
+  "note": "0.125 in on every edge, included in the PDF page size"
+ },
+ "safe_in": {
+  "v": 0.25,
+  "src": "https://www.prestophoto.com/help/10x10+Seamless+Layflat+Photo+Book (text margin); https://www.prestophoto.com/help/PDF+Specs (important elements)",
+  "status": "conflicting",
+  "note": "the product page gives a 0.25 in text margin from the trimmed edge; the general PDF Specs page recommends 3/4 in (21 mm) for important elements, and 0.25 in for full-bleed designs"
+ },
+ "fold_trim_in": {
+  "v": 0.125,
+  "src": "https://www.prestophoto.com/help/10x10+Seamless+Layflat+Photo+Book",
+  "status": "vendor",
+  "note": "a photo across two pages is split in two and 0.125 in is trimmed from each half at the fold"
+ },
+ "fold_safe_in": {
+  "v": 0.25,
+  "src": "derived: the 0.25 in text margin is from every trimmed edge, and each page's inner edge is trimmed at the fold (https://www.prestophoto.com/help/10x10+Seamless+Layflat+Photo+Book)",
+  "status": "derived"
+ },
+ "ppi_recommended": {
+  "v": 300,
+  "src": "https://www.prestophoto.com/help/10x10+Seamless+Layflat+Photo+Book",
+  "status": "vendor",
+  "note": "under 150 ppi is flagged low, under 70 very low"
+ },
+ "pages_min": {
+  "v": 4,
+  "src": "https://www.prestophoto.com/help/10x10+Seamless+Layflat+Photo+Book",
+  "status": "vendor"
+ },
+ "pages_max": {
+  "v": 100,
+  "src": "https://www.prestophoto.com/help/10x10+Seamless+Layflat+Photo+Book",
+  "status": "vendor"
+ },
+ "cover_side_in": {
+  "v": [
+   10.188,
+   10.375
+  ],
+  "src": "https://www.prestophoto.com/help/10x10+Seamless+Layflat+Photo+Book",
+  "status": "vendor",
+  "note": "front and back as separate files; 0.125 in bleed at top, bottom and outer edge, none at the spine edge"
+ },
+ "colour_space": {
+  "v": "sRGB",
+  "src": "https://www.prestophoto.com/help/PDF+Specs",
+  "status": "vendor",
+  "note": "recommended; the same page also says to leave a PDF's colour space in its original profile and not to convert CMYK to sRGB",
+  "rule": "recommended"
+ },
+ "pdf_version_min": {
+  "v": "1.5",
+  "src": "https://www.prestophoto.com/help/PDF+Specs",
+  "status": "vendor",
+  "note": "'Set compatibility mode to Acrobat 6 or higher' (PDF 1.5); its Microsoft Office answer recommends PDF 1.7",
+  "rule": "recommended"
+ },
+ "max_pdf_bytes": {
+  "v": 2000000000,
+  "src": "https://www.prestophoto.com/help/PDF+Specs",
+  "status": "vendor",
+  "note": "'less than 2GBs', read as 2,000,000,000 bytes"
+ },
+ "notes": [
+  "The spine is not in the upload files; its width grows with the page count.",
+  "Embed the full font families (PDF Specs)."
+ ]
+}

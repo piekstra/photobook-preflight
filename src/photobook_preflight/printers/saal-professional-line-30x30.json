@@ -1,0 +1,85 @@
+{
+ "key": "saal-professional-line-30x30",
+ "aliases": [
+  "saal30"
+ ],
+ "vendor": "Saal Digital",
+ "product": "Professional Line photo book, 30 x 30 cm, lay-flat (European stores)",
+ "checked": "2026-12-07",
+ "unit": {
+  "v": "spread",
+  "src": "https://www.saal-digital.com/service/professional-zone/create-your-files-in-indesign/",
+  "status": "vendor",
+  "note": "every double page is one page in the PDF; the cover is designed as its own double page and can go in the same upload or a second PDF"
+ },
+ "trim_mm": {
+  "v": [
+   300.0,
+   300.0
+  ],
+  "src": "https://www.saal-digital.eu/photo-book/30-x-30-professional-line-photo-book/",
+  "status": "vendor",
+  "note": "closed size"
+ },
+ "bleed_mm": {
+  "v": 2.0,
+  "src": "https://www.saal-digital.com/photo-book/professional-zone/",
+  "status": "unverified",
+  "note": "the vendor's pages that load without a browser give no figure (the dimensions table and the templates hold it); 2 mm on every side is an earlier reading of the templates, not confirmed on a page"
+ },
+ "safe_mm": {
+  "v": 10,
+  "src": "https://www.saal-digital.com/service/professional-zone/create-your-files-in-indesign/",
+  "status": "vendor",
+  "note": "keep elements 'about 1 cm from the bleed line'"
+ },
+ "fold_safe_mm": {
+  "v": null,
+  "src": "not published: https://www.saal-digital.com/service/professional-zone/create-your-files-in-photoshop/ names the centrefold in the templates without a figure",
+  "status": "unknown"
+ },
+ "ppi_recommended": {
+  "v": null,
+  "src": "not published: https://www.saal-digital.com/service/professional-zone/resolution-colour-space-and-file-formats/ points to each product's dimensions table",
+  "status": "unknown"
+ },
+ "pages_min": {
+  "v": 26,
+  "src": "https://www.saal-digital.eu/photo-book/30-x-30-professional-line-photo-book/",
+  "status": "vendor",
+  "note": "the page does not say how a double page counts; this tool counts it as two pages"
+ },
+ "pages_max": {
+  "v": 130,
+  "src": "https://www.saal-digital.eu/photo-book/30-x-30-professional-line-photo-book/",
+  "status": "vendor"
+ },
+ "colour_space": {
+  "v": "sRGB IEC61966-2.1",
+  "src": "https://www.saal-digital.com/service/professional-zone/create-your-files-in-indesign/; https://www.saal-digital.com/service/professional-zone/create-your-files-in-photoshop/",
+  "status": "vendor",
+  "note": "the file-format page also accepts Adobe RGB (1998) and ProPhoto RGB image files, never CMYK"
+ },
+ "bit_depth": {
+  "v": 8,
+  "src": "https://www.saal-digital.com/service/professional-zone/resolution-colour-space-and-file-formats/",
+  "status": "vendor",
+  "note": "stated for TIFF; JPEG and PNG files are 8 bit"
+ },
+ "max_file_bytes": {
+  "v": 157286400,
+  "src": "https://www.saal-digital.com/service/professional-zone/resolution-colour-space-and-file-formats/",
+  "status": "vendor",
+  "note": "'Maximum 150 MB (157,286,400 bytes)' per file in Saal's desktop software"
+ },
+ "max_pdf_bytes": {
+  "v": 200000000,
+  "src": "https://www.saal-digital.com/service/professional-zone/resolution-colour-space-and-file-formats/",
+  "status": "vendor",
+  "note": "web shop upload, 'Maximum 200 MB', read as 200,000,000 bytes"
+ },
+ "notes": [
+  "The cover's size and the spine width depend on the page count and are shown in Saal's software.",
+  "Saal publishes ICC profiles for soft proofing: https://www.saal-digital.com/service/icc-profile"
+ ]
+}

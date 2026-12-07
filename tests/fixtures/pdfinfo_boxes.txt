@@ -1,0 +1,7 @@
+Pages:           3
+Page    1 MediaBox:      0.00     0.00   882.00   882.00
+Page    1 TrimBox:       9.00     9.00   873.00   873.00
+Page    2 MediaBox:      0.00     0.00   882.00   882.00
+Page    2 TrimBox:       9.00     9.00   873.00   873.00
+Page    3 MediaBox:      0.00     0.00   882.00   882.00
+Page    3 TrimBox:       not a number

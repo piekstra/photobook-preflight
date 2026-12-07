@@ -1,0 +1,6 @@
+page   num  type   width height color comp bpc  enc interp  object ID x-ppi y-ppi size ratio
+--------------------------------------------------------------------------------------------
+   1     0 image    3675  3675  icc     3   8  jpeg   no         4  0   300   300 1200K 3.0%
+   2     1 image    1838  3675  icc     3   8  jpeg   no         7  0   300   300  640K 3.2%
+   2     2 smask    1838  3675  gray    1   8  image  no         8  0   300   300   10K 0.1%
+this line is not an image row
