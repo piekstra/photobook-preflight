@@ -16,7 +16,7 @@ for PDFs when it is installed; without it a byte scan of the file reads the same
 PDFs that layout tools and image exporters write. Pillow is needed only for image formats other than JPEG and PNG.
 
 ```sh
-pip install git+https://github.com/piekstra/photobook-preflight@v0.1.0    # a release tag, or a commit
+pip install git+https://github.com/storybook-kit/photobook-preflight@v0.1.1    # a release tag, or a commit
 photobook-preflight --help          # or: python -m photobook_preflight --help
 ```
 

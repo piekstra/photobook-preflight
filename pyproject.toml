@@ -19,7 +19,7 @@ images = ["Pillow"]   # only for image formats other than JPEG and PNG
 photobook-preflight = "photobook_preflight.cli:main"
 
 [project.urls]
-Source = "https://github.com/piekstra/photobook-preflight"
+Source = "https://github.com/storybook-kit/photobook-preflight"
 
 [tool.setuptools.dynamic]
 version = {attr = "photobook_preflight.__version__"}
